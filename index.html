@@ -11,7 +11,6 @@
   <meta property="og:locale" content="es_AR">
   <meta property="og:title" content="Héctor Stagnaro | Estudio Jurídico en Neuquén">
   <meta property="og:description" content="Más de 20 años de experiencia. Asesoramiento legal claro, responsable y personalizado.">
-  <meta property="og:image" content="og.webp"><!-- [PENDIENTE] imagen 1200x630 -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -45,12 +44,11 @@
     h1,h2,h3,p{margin-top:0}
     h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.02;letter-spacing:-.02em}
     h1{font-size:clamp(2.9rem,6.4vw,6.2rem);margin:22px 0}
-    h2{font-size:clamp(2.4rem,4.8vw,4.6rem);margin:16px 0 22px}
+    h2{font-size:clamp(2.2rem,4.2vw,4rem);margin:14px 0 18px}
     h3{font-size:clamp(1.6rem,2.4vw,2.1rem);margin-bottom:12px}
     .lead{font-size:clamp(1rem,1.3vw,1.15rem);line-height:1.75;max-width:600px}
     .icon{width:19px;height:19px;flex:none;stroke:currentColor;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
     .icon-wa{width:20px;height:20px;flex:none;fill:currentColor}
-    .pending{font-size:.78rem;color:#a2864f;font-weight:600}
     /* Botones */
     .btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 24px;border:1px solid transparent;border-radius:2px;background:var(--gold);color:var(--navy);font-size:.78rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;transition:background .3s var(--ease),transform .3s var(--ease),box-shadow .3s var(--ease)}
     .btn:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s var(--ease-out)}
@@ -85,7 +83,7 @@
     .icon-btn{display:none;width:48px;height:48px;align-items:center;justify-content:center;background:none;border:0;color:inherit;cursor:pointer}
     .icon-btn .icon{width:23px;height:23px}
     /* Hero */
-    .hero{min-height:100svh;position:relative;display:flex;align-items:center;overflow:hidden;background:radial-gradient(900px 600px at 85% 30%,rgba(184,155,94,.14),transparent 60%),linear-gradient(160deg,#22324a,#151f2c 70%);color:#fff;padding:calc(var(--header-h) + 60px) 0 90px}
+    .hero{min-height:100svh;position:relative;display:flex;align-items:center;overflow:hidden;background:radial-gradient(900px 600px at 85% 30%,rgba(184,155,94,.14),transparent 60%),linear-gradient(160deg,#22324a,#151f2c 70%);color:#fff;padding:calc(var(--header-h) + 36px) 0 56px}
     .hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 1px,transparent 1px 120px);pointer-events:none}
     .hero-grid{display:grid;grid-template-columns:1fr;gap:50px;align-items:center}
     .hero h1{font-size:clamp(2.7rem,5.2vw,5rem)}
@@ -93,7 +91,7 @@
     .hero .lead{color:rgba(255,255,255,.84);margin-bottom:34px}
     .hero-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
     .hero-place{display:flex;align-items:center;gap:8px;margin:26px 0 0;font-size:.8rem;color:rgba(255,255,255,.7)}
-    .portrait{position:relative;width:min(100%,440px);aspect-ratio:4/5;margin:0 auto;transform:translate3d(0,var(--py,0px),0)}
+    .portrait{position:relative;width:min(100%,440px,calc((100svh - var(--header-h) - 130px) * .8));aspect-ratio:4/5;margin:0 auto;transform:translate3d(0,var(--py,0px),0)}
     .portrait:after{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--gold);z-index:-1}
     .portrait-in{position:absolute;inset:0;overflow:hidden;background:var(--navy-2);display:grid;place-items:center}
     .portrait-ph{text-align:center;color:rgba(212,189,141,.6);font-family:var(--serif);font-size:4rem;line-height:1}
@@ -127,12 +125,13 @@
     .fact p{margin:0;font-size:.9rem;color:var(--navy);font-weight:600;line-height:1.4}
     .fact p span{display:block;font-weight:400;color:var(--muted);font-size:.82rem}
     /* Áreas */
-    .areas{padding:clamp(80px,10vw,140px) 0;background:var(--ivory)}
-    .section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:50px}
+    .areas{padding:clamp(56px,9vh,100px) 0;background:var(--ivory)}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:clamp(26px,4vh,44px)}
     .section-head h2{max-width:680px;margin-bottom:0}
     .section-head>p{max-width:330px;font-size:.92rem;margin-bottom:5px;color:var(--muted)}
     .areas-grid{display:grid;grid-template-columns:1fr;gap:14px}
-    .area{position:relative;overflow:hidden;background:linear-gradient(160deg,#22324a,#151f2c);color:#fff;padding:34px 30px 30px;display:flex;flex-direction:column;gap:6px;min-height:340px;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+    .swipe-hint{display:none;align-items:center;gap:8px;margin-top:14px;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink);font-weight:700}
+    .area{position:relative;overflow:hidden;background:linear-gradient(160deg,#22324a,#151f2c);color:#fff;padding:30px 26px 26px;display:flex;flex-direction:column;gap:4px;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
     .area:after{content:"";position:absolute;inset:12px;border:1px solid rgba(184,155,94,.45);pointer-events:none;transition:inset .5s var(--ease),border-color .5s}
     .area:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(212,189,141,.16),transparent 60%)}
     .area:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(21,31,44,.8)}
@@ -140,11 +139,11 @@
     .area .wm{position:absolute;right:-18px;bottom:-14px;width:150px;height:130px;color:#fff;opacity:.07;transition:transform .8s var(--ease-out)}
     .area:hover .wm{transform:translate(-6px,-6px)}
     .area-tag{font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:#d4bd8d;margin-bottom:10px}
-    .area h3{color:#fff;font-size:clamp(1.7rem,2.4vw,2.2rem);margin-bottom:10px;max-width:420px}
-    .area p{position:relative;font-size:.9rem;color:rgba(255,255,255,.74);margin:0 0 22px;flex:1;max-width:460px}
+    .area h3{color:#fff;font-size:clamp(1.55rem,2vw,1.9rem);margin-bottom:10px;max-width:420px}
+    .area p{position:relative;font-size:.87rem;line-height:1.6;color:rgba(255,255,255,.74);margin:0 0 20px;flex:1;max-width:460px}
     .area .text-link{position:relative;align-self:flex-start;color:#fff}
     /* Cita personal */
-    .about{position:relative;background:var(--navy);color:#fff;padding:clamp(90px,12vw,160px) 0;overflow:hidden}
+    .about{position:relative;background:var(--navy);color:#fff;padding:clamp(64px,11vh,130px) 0;overflow:hidden}
     .about:before{content:"\201C";position:absolute;right:4vw;top:-.18em;font-family:var(--serif);font-size:clamp(16rem,34vw,32rem);line-height:1;color:rgba(184,155,94,.08);transform:translate3d(0,var(--qy,0px),0);pointer-events:none}
     .about blockquote{margin:0;font-family:var(--serif);font-size:clamp(2.3rem,5vw,4.8rem);line-height:1.08;letter-spacing:-.015em;max-width:980px}
     .about blockquote em{font-style:normal;color:#d6c39b}
@@ -154,18 +153,8 @@
     .signature small{display:block;font-family:var(--sans);font-size:.65rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-top:10px}
     .js .sig-draw{clip-path:inset(0 100% 0 0);transition:clip-path 1.8s var(--ease) .3s}
     .js .sig-draw.visible{clip-path:inset(0)}
-    /* Opiniones */
-    .reviews{background:var(--paper);padding:clamp(80px,10vw,130px) 0}
-    .rating{display:flex;align-items:center;gap:14px;margin-bottom:30px}
-    .stars{display:flex;gap:3px;color:var(--gold)}
-    .stars svg{width:16px;height:16px;fill:currentColor}
-    .reviews-grid{display:grid;grid-template-columns:1fr;gap:14px}
-    .review{margin:0;background:var(--ivory);border:1px dashed rgba(184,155,94,.6);padding:28px;display:flex;flex-direction:column;gap:16px}
-    .review blockquote{margin:0;font-family:var(--serif);font-size:1.3rem;line-height:1.35;color:var(--navy)}
-    .review figcaption{font-size:.8rem;color:var(--muted)}
-    .reviews .text-link{margin-top:30px;color:var(--navy)}
     /* Proceso (línea ligada al scroll) */
-    .process{padding:clamp(80px,10vw,140px) 0;background:var(--ivory)}
+    .process{padding:clamp(56px,9vh,100px) 0;background:var(--ivory)}
     .steps{position:relative;display:grid;grid-template-columns:1fr;padding-left:34px}
     .steps:before,.steps:after{content:"";position:absolute;left:0;top:8px;bottom:44px;width:2px;background:var(--line)}
     .steps:after{background:var(--gold);transform:scaleY(var(--sp,0));transform-origin:top;box-shadow:0 0 14px rgba(184,155,94,.55)}
@@ -178,7 +167,7 @@
     .step h3{font-family:var(--sans);font-size:.98rem;font-weight:700;letter-spacing:0;margin-bottom:8px}
     .step p{font-size:.88rem;color:#6d6b66;max-width:260px;margin:0}
     /* FAQ */
-    .faq{background:var(--sand);padding:clamp(80px,10vw,140px) 0}
+    .faq{background:var(--sand);padding:clamp(56px,9vh,100px) 0}
     .faq-layout{display:grid;grid-template-columns:1fr;gap:32px}
     .faq-intro p{color:#696761;max-width:300px}
     .faq-list{border-top:1px solid rgba(30,42,58,.2)}
@@ -194,32 +183,24 @@
     .faq-item.open .faq-answer{grid-template-rows:1fr}
     .faq-item.open .faq-answer p{opacity:1;transform:none}
     /* CTA final (cortina) */
-    .final-cta{position:relative;overflow:hidden;background:var(--sand);color:#fff;padding:clamp(100px,13vw,180px) 0}
+    .final-cta{position:relative;overflow:hidden;background:var(--sand);color:#fff;padding:clamp(56px,10vh,110px) 0}
     .final-bg{position:absolute;inset:0;clip-path:inset(var(--cy,0%) var(--cx,0%));background:radial-gradient(800px 500px at 80% 20%,rgba(184,155,94,.18),transparent 60%),linear-gradient(160deg,#22324a,#151f2c 75%)}
-    .final-content{display:grid;grid-template-columns:1fr;gap:40px;align-items:end}
-    .final-content h2{max-width:780px}
+    .final-content{display:grid;grid-template-columns:1fr;gap:28px;align-items:center}
+    .final-content h2{max-width:640px;margin-bottom:0}
+    .final-note{display:flex;align-items:center;gap:8px;margin:18px 0 0;font-size:.82rem;color:rgba(255,255,255,.65)}
     .final-content .lead{color:rgba(255,255,255,.75);margin-bottom:26px}
-    .phone-big{display:inline-flex;align-items:center;gap:14px;font-family:var(--serif);font-size:clamp(2.4rem,5.4vw,4.4rem);line-height:1;color:var(--gold-2);margin-bottom:30px;transition:color .3s}
+    .phone-big{display:inline-flex;align-items:center;gap:14px;font-family:var(--serif);font-size:clamp(2.4rem,5.4vw,4.4rem);line-height:1;color:var(--gold-2);margin-bottom:22px;transition:color .3s}
     .phone-big .icon{width:.6em;height:.6em;stroke-width:1.2}
     .phone-big:hover{color:#fff}
     .final-actions{display:flex;flex-wrap:wrap;gap:14px}
-    .contact-panel{border-top:1px solid rgba(255,255,255,.25);padding-top:28px}
-    .contact-panel small{display:block;text-transform:uppercase;letter-spacing:.15em;color:#d3c19b;font-size:.66rem;font-weight:700;margin-bottom:10px}
-    .contact-panel p{color:rgba(255,255,255,.75);font-size:.9rem;margin-bottom:24px}
     /* Footer */
-    .site-footer{background:#111a25;color:#fff;padding:60px 0 26px}
-    .footer-top{display:grid;grid-template-columns:1fr 1fr;gap:35px 20px;padding-bottom:50px}
-    .footer-brand{grid-column:span 2}
-    .footer-brand p{color:rgba(255,255,255,.55);font-size:.84rem;max-width:300px;margin-top:22px}
-    .footer-col h2{font-family:var(--sans);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#d2bd8f;margin:5px 0 20px;font-weight:700}
-    .footer-col a,.footer-col p{display:block;color:rgba(255,255,255,.72);font-size:.84rem;margin:0 0 11px;transition:color .2s}
-    .footer-col a:hover{color:#fff}
-    .footer-col .pending{color:rgba(212,189,141,.7)}
-    .footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:22px;display:flex;flex-direction:column;gap:10px;color:rgba(255,255,255,.45);font-size:.72rem}
-    .footer-bottom nav{display:flex;flex-wrap:wrap;gap:6px 16px}
-    .footer-bottom a{color:rgba(255,255,255,.65)}.footer-bottom a:hover{color:#fff}
-    .credit{font-size:.68rem;color:rgba(255,255,255,.4)}
-    .disclaimer{font-size:.7rem;color:rgba(255,255,255,.38);max-width:760px;margin:0}
+    .site-footer{background:#111a25;color:rgba(255,255,255,.7);padding:30px 0 24px;font-size:.8rem}
+    .footer-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px}
+    .footer-row nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+    .footer-row a:hover{color:#fff}
+    .footer-row .brand{color:#fff}
+    .footer-legal{margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:.72rem;color:rgba(255,255,255,.45)}
+    .footer-legal a{color:rgba(255,255,255,.6)}
     /* WhatsApp flotante */
     .wa-float{position:fixed;z-index:900;right:17px;bottom:17px;width:56px;height:56px;border-radius:50%;background:var(--gold-2);color:var(--navy);display:grid;place-items:center;box-shadow:0 8px 28px rgba(0,0,0,.22);transition:transform .35s var(--ease),opacity .35s;transform:scale(.6);opacity:0}
     .wa-float.show{transform:none;opacity:1}
@@ -232,12 +213,10 @@
       .facts-grid{grid-template-columns:repeat(3,1fr)}
       .fact{border-bottom:0;padding:34px 24px 34px 0}.fact+.fact{border-left:1px solid var(--line);padding-left:28px}
       .areas-grid{grid-template-columns:repeat(2,1fr)}.area:last-child{grid-column:span 2}
-      .reviews-grid{grid-template-columns:repeat(3,1fr)}
       .about-text{grid-template-columns:1fr auto;gap:8vw}
       .faq-layout{grid-template-columns:.8fr 1.2fr;gap:8vw}
-      .final-content{grid-template-columns:1fr .5fr;gap:8vw}
-      .contact-panel{border-top:0;border-left:1px solid rgba(255,255,255,.25);padding:0 0 0 32px}
-      .footer-top{grid-template-columns:1.3fr .8fr .8fr;gap:50px}.footer-brand{grid-column:auto}
+      .final-content{grid-template-columns:1.1fr auto;gap:6vw}
+      .final-right{border-left:1px solid rgba(255,255,255,.22);padding-left:5vw}
       .wa-float{width:60px;height:60px;right:24px;bottom:24px}
     }
     /* Desktop ≥1024 */
@@ -246,6 +225,9 @@
       .portrait{margin:0 0 0 auto}
       .areas-grid{grid-template-columns:repeat(6,1fr)}
       .area{grid-column:span 2}.area:nth-child(-n+2){grid-column:span 3}.area:last-child{grid-column:span 2}
+    }
+    @media(min-width:1200px){
+      .areas-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.area,.area:nth-child(-n+2),.area:last-child{grid-column:auto}
       .steps{grid-template-columns:repeat(4,1fr);padding:52px 0 0}
       .steps:before,.steps:after{left:0;right:0;top:0;bottom:auto;width:auto;height:2px}
       .steps:after{transform:scaleX(var(--sp,0));transform-origin:left}
@@ -265,9 +247,27 @@
       .main-nav.open a{opacity:1;transform:none}
       .main-nav.open a:nth-child(2){transition-delay:.05s}.main-nav.open a:nth-child(3){transition-delay:.1s}.main-nav.open a:nth-child(4){transition-delay:.15s}
       .main-nav .btn{display:inline-flex;margin-top:16px}.main-nav .btn:first-of-type{margin-top:28px}
-      .hero{min-height:auto;padding:calc(var(--header-h) + 56px) 0 80px}
-      .portrait{width:min(78%,340px)}
-      .badge{left:-14px;top:22px;padding:12px 14px}.badge strong{font-size:2rem}
+      .hero{min-height:100svh;padding:calc(var(--header-h) + 24px) 0 32px}
+      .hero-grid{gap:22px}
+      .hero h1{font-size:2.35rem;margin:0 0 14px}
+      .hero .lead{font-size:.95rem;margin-bottom:22px}
+      .hero .eyebrow,.hero-place,.portrait figcaption{display:none}
+      .portrait{order:-1;width:124px;margin:0}
+      .portrait:after{inset:8px -8px -8px 8px}
+      .badge{left:calc(100% + 26px);top:50%;transform:translateY(-50%)!important;padding:12px 14px}.badge strong{font-size:2rem}
+      .hero-actions{flex-direction:column;align-items:stretch;gap:10px}.hero-actions .btn{width:100%}
+      .areas-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(-1 * var(--gutter));padding:0 var(--gutter) 6px;scrollbar-width:none}
+      .areas-grid::-webkit-scrollbar{display:none}
+      .area{flex:0 0 84%;min-height:330px;scroll-snap-align:center}
+      .swipe-hint{display:flex}
+      .steps{padding-left:30px}
+      .step{padding-bottom:20px;display:grid;grid-template-columns:46px 1fr;column-gap:8px}
+      .step-no{font-size:2rem;margin:0;grid-row:span 2}
+      .process,.areas,.faq{padding:48px 0}
+      .step h3{margin-bottom:4px}.step p{font-size:.84rem}
+      .step:before{left:-35px;top:4px}
+      .process .section-head>p{display:none}
+      .final-actions .btn{flex:1}
       .section-head{display:block}.section-head>p{margin-top:18px}
     }
     @media(max-width:420px){.hero-actions,.final-actions{flex-direction:column;align-items:stretch}.hero-actions .btn,.final-actions .btn{width:100%}}
@@ -344,7 +344,7 @@
       </div>
       <figure class="portrait" id="portrait" style="margin-block:0">
         <div class="portrait-in">
-          <div class="portrait-ph" aria-hidden="true">HS<small>perfil.webp</small></div>
+          <div class="portrait-ph" aria-hidden="true">HS</div>
           <div class="portrait-img" role="img" aria-label="Retrato de Héctor Stagnaro"></div>
         </div>
         <figcaption>Héctor Stagnaro · Abogado</figcaption>
@@ -374,6 +374,7 @@
         <article class="area reveal"><svg class="wm" aria-hidden="true"><use href="#logo-hs"/></svg><span class="area-tag">Accidentes</span><h3>Accidente de tránsito o laboral.</h3><p>Las primeras decisiones son fundamentales. Un error inicial puede afectar todo el reclamo posterior.</p><a class="text-link" href="https://wa.me/5492995812683?text=Hola%20H%C3%A9ctor%2C%20quisiera%20consultar%20por%20un%20accidente." target="_blank" rel="noopener noreferrer">Consultar <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
         <article class="area reveal"><svg class="wm" aria-hidden="true"><use href="#logo-hs"/></svg><span class="area-tag">Despidos</span><h3>Despido sin causa.</h3><p>Ante un despido injustificado, el trabajador tiene derechos que muchas veces desconoce. Firmar sin asesoramiento puede perjudicar el reclamo.</p><a class="text-link" href="https://wa.me/5492995812683?text=Hola%20H%C3%A9ctor%2C%20quisiera%20consultar%20por%20un%20despido." target="_blank" rel="noopener noreferrer">Consultar <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
       </div>
+      <p class="swipe-hint" aria-hidden="true">Deslizá para ver más <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></p>
     </div>
   </section>
 
@@ -403,23 +404,6 @@
     </div>
   </section>
 
-  <section class="reviews" id="opiniones" aria-labelledby="opiniones-title">
-    <div class="container">
-      <div class="section-head">
-        <div class="reveal"><span class="eyebrow">Opiniones en Google</span><h2 id="opiniones-title">Lo que dicen quienes consultaron.</h2></div>
-        <div class="rating reveal"><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span class="pending">[PENDIENTE] puntaje</span></div>
-      </div>
-      <!-- Usar solo reseñas reales del perfil de Google, con autorización. No inventar. -->
-      <div class="reviews-grid">
-        <figure class="review reveal"><blockquote>[PENDIENTE] Reseña real de Google.</blockquote><figcaption>Nombre e inicial · Google</figcaption></figure>
-        <figure class="review reveal"><blockquote>[PENDIENTE] Reseña real de Google.</blockquote><figcaption>Nombre e inicial · Google</figcaption></figure>
-        <figure class="review reveal"><blockquote>[PENDIENTE] Reseña real de Google.</blockquote><figcaption>Nombre e inicial · Google</figcaption></figure>
-      </div>
-      <!-- [PENDIENTE] href del perfil de Google Business -->
-      <a class="text-link reveal" href="#opiniones" aria-disabled="true">Ver todas en Google <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-  </section>
-
   <section class="faq" id="preguntas" aria-labelledby="faq-title">
     <div class="container faq-layout">
       <div class="faq-intro reveal"><span class="eyebrow">Preguntas frecuentes</span><h2 id="faq-title">Antes de consultar.</h2><p>Lo que conviene saber sobre el primer contacto.</p></div>
@@ -439,32 +423,29 @@
       <div class="reveal">
         <span class="eyebrow light">Consultas</span>
         <h2 id="contacto-title">Una consulta a tiempo puede evitar problemas mayores.</h2>
+      </div>
+      <div class="final-right reveal">
         <a class="phone-big" href="tel:+5492995812683" aria-label="Llamar al 299 581 2683"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>299 581 2683</a>
         <div class="final-actions">
-          <a class="btn" href="tel:+5492995812683"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Llamar al 299 581 2683</a>
-          <a class="btn btn-outline" href="https://wa.me/5492995812683?text=Hola%20H%C3%A9ctor%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer"><svg class="icon-wa" aria-hidden="true"><use href="#i-wa"/></svg>Consultar por WhatsApp</a>
+          <a class="btn" href="tel:+5492995812683"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Llamar</a>
+          <a class="btn btn-outline" href="https://wa.me/5492995812683?text=Hola%20H%C3%A9ctor%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer"><svg class="icon-wa" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
         </div>
+        <p class="final-note"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Neuquén · Atención presencial y virtual</p>
       </div>
-      <aside class="contact-panel reveal"><small>Atención</small><p><strong>Presencial</strong> · <span class="pending">[PENDIENTE] Dirección</span>, Neuquén<br><strong>Virtual</strong> · Con coordinación previa</p><small>Celular y WhatsApp</small><p><strong>+54 9 299 581-2683</strong></p></aside>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
   <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a class="brand" href="#inicio" aria-label="Estudio Jurídico Héctor Stagnaro, inicio"><span class="brand-mark" aria-hidden="true"><svg width="48" height="42"><use href="#logo-hs"/></svg></span><span class="brand-name"><strong>Héctor Stagnaro</strong><small>Estudio jurídico · Neuquén</small></span></a>
-        <p>Más de 20 años de experiencia profesional brindando asesoramiento legal claro, responsable y personalizado.</p>
-      </div>
-      <div class="footer-col"><h2>Explorar</h2><a href="#areas">Áreas de consulta</a><a href="#sobre-mi">Sobre mí</a><a href="#proceso">Cómo trabajo</a><a href="#preguntas">Preguntas</a></div>
-      <div class="footer-col"><h2>Contacto</h2><a href="tel:+5492995812683">Llamar · 299 581 2683</a><a href="https://wa.me/5492995812683" target="_blank" rel="noopener noreferrer">WhatsApp · 299 581 2683</a><p class="pending">[PENDIENTE] Dirección</p><p class="pending">[PENDIENTE] Email</p><p class="pending">[PENDIENTE] Instagram</p></div>
+    <div class="footer-row">
+      <a class="brand" href="#inicio" aria-label="Estudio Jurídico Héctor Stagnaro, inicio"><span class="brand-mark" aria-hidden="true"><svg width="48" height="42"><use href="#logo-hs"/></svg></span><span class="brand-name"><strong>Héctor Stagnaro</strong><small>Estudio jurídico · Neuquén</small></span></a>
+      <nav aria-label="Secciones"><a href="#areas">Áreas</a><a href="#sobre-mi">Sobre mí</a><a href="#proceso">Cómo trabajo</a><a href="#preguntas">Preguntas</a></nav>
+      <nav aria-label="Contacto"><a href="tel:+5492995812683">Llamar · 299 581 2683</a><a href="https://wa.me/5492995812683" target="_blank" rel="noopener noreferrer">WhatsApp</a></nav>
     </div>
-    <div class="footer-bottom">
-      <p class="disclaimer">La información de este sitio es general y no constituye asesoramiento jurídico para un caso particular. El contacto inicial no implica aceptación de patrocinio.</p>
-      <nav aria-label="Legales"><a href="legal.html#aviso">Aviso legal</a><a href="legal.html#privacidad">Privacidad</a><a href="legal.html#terminos">Términos</a></nav>
-      <span>© <span id="year">2026</span> Estudio Jurídico Héctor Stagnaro. Todos los derechos reservados.</span>
-      <a class="credit" href="https://iuremarketingabogados.com.ar/" target="_blank" rel="noopener">Diseño &amp; creación web · IURE</a>
+    <div class="footer-row footer-legal">
+      <span>© <span id="year">2026</span> Estudio Jurídico Héctor Stagnaro · <a href="legal.html#aviso">Aviso legal</a> · <a href="legal.html#privacidad">Privacidad</a> · <a href="legal.html#terminos">Términos</a></span>
+      <a href="https://iuremarketingabogados.com.ar/" target="_blank" rel="noopener">Diseño &amp; creación web · IURE</a>
     </div>
   </div>
 </footer>
@@ -497,7 +478,7 @@
       portrait.style.setProperty('--py', `${Math.min(y, vh) * -.08}px`);
       const ar = about.getBoundingClientRect();
       about.style.setProperty('--qy', `${(ar.top + ar.height / 2 - vh / 2) * -.15}px`);
-      const c = clamp(finalSec.getBoundingClientRect().top / vh);
+      const fr = finalSec.getBoundingClientRect(), c = clamp((fr.bottom - vh) / fr.height);
       finalBg.style.setProperty('--cy', `${c * 10}%`);
       finalBg.style.setProperty('--cx', `${c * 6}%`);
     }
